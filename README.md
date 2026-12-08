@@ -51,6 +51,7 @@ https://raw.githubusercontent.com/kychitoge/vbook-ext/main/plugin.json
 | <img src="https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/ai/vbook_hdsd/icon.png" width="40"> | **HDSD AI** | [vbookapp.gitbook.io/huong-dan-su-dung](https://vbookapp.gitbook.io/huong-dan-su-dung) | 2 | ai | vi_VN |
 | <img src="https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/audio/kychi_kenhtruyenma/icon.png" width="40"> | **Kenh Truyen Ma** | [kenhtruyenma.com](https://kenhtruyenma.com) | 2 | audio | vi_VN |
 | <img src="https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/news/kychi_vbook_docs/icon.png" width="40"> | **Hướng dẫn sử dụng VBook** | [vbookapp.gitbook.io/huong-dan-su-dung](https://vbookapp.gitbook.io/huong-dan-su-dung) | 8 | news | vi_VN |
+| <img src="https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/novel/sangtacviet-proxy/icon.png" width="40"> | **[APP] Sáng Tác Việt** | [sangtacviet.com](https://sangtacviet.com) | 4 | novel | vi |
 
 ### 3. Hướng dẫn cài đặt
 

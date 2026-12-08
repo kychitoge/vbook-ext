@@ -267,6 +267,17 @@
       "description": "Hướng dẫn sử dụng Vbook. Đóng góp bởi ngatngay, duongden",
       "type": "news",
       "locale": "vi_VN"
+    },
+    {
+      "name": "[APP] Sáng Tác Việt",
+      "author": "kychi",
+      "path": "https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/novel/sangtacviet-proxy/plugin.zip",
+      "version": 4,
+      "source": "https://sangtacviet.com",
+      "icon": "https://raw.githubusercontent.com/kychitoge/vbook-ext/main/extensions/novel/sangtacviet-proxy/icon.png",
+      "description": "STV vi/zh.\nFreemium 50c/ngày.\nCHỈ ĐỌC,KHÔNG TẢI\n\nib @kyctg để mua key",
+      "type": "novel",
+      "locale": "vi"
     }
   ]
 }
